@@ -6,7 +6,6 @@ Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
  gobject-introspection,
- libgirepository1.0-dev,
  libgtk-4-dev (>= 4.4),
  meson,
  valac
